@@ -1,0 +1,43 @@
+{
+  "name": "signpost",
+  "source": "signpost.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 104,
+  "foot": [
+    52,
+    93
+  ],
+  "shadow": "signpost_shadow.png",
+  "units_per_px": 0.01013628,
+  "footprint": [
+    0.6287,
+    0.275
+  ],
+  "atlas": "signpost_atlas.png",
+  "palette_colors": 26,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "signpost_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          97,
+          100
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

@@ -1,0 +1,58 @@
+{
+  "name": "calico_cat",
+  "source": "calico_cat.glb",
+  "view": "iso8",
+  "dirs": [
+    "S",
+    "SE",
+    "E",
+    "NE",
+    "N",
+    "NW",
+    "W",
+    "SW"
+  ],
+  "cell": 64,
+  "foot": [
+    32,
+    55
+  ],
+  "shadow": "calico_cat_shadow.png",
+  "units_per_px": 0.01874300619094774,
+  "atlas": "calico_cat_atlas.png",
+  "palette_colors": 24,
+  "outline": "tinted",
+  "clips": {
+    "idle": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "calico_cat_idle.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          53,
+          58
+        ]
+      }
+    },
+    "walk": {
+      "row": 8,
+      "frames": 8,
+      "fps": 9.14,
+      "loop": true,
+      "sheet": "calico_cat_walk.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          51,
+          59
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

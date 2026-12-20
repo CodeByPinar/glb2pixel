@@ -1,0 +1,43 @@
+{
+  "name": "tea_house",
+  "source": "tea_house.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 416,
+  "foot": [
+    208,
+    329
+  ],
+  "shadow": "tea_house_shadow.png",
+  "units_per_px": 0.00483525,
+  "footprint": [
+    1.4212,
+    1.4202
+  ],
+  "atlas": "tea_house_atlas.png",
+  "palette_colors": 27,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "tea_house_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          300,
+          301
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

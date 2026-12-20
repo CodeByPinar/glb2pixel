@@ -1,0 +1,43 @@
+{
+  "name": "sled",
+  "source": "sled.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 80,
+  "foot": [
+    40,
+    59
+  ],
+  "shadow": "sled_shadow.png",
+  "units_per_px": 0.0345267,
+  "footprint": [
+    2.5079,
+    0.9841
+  ],
+  "atlas": "sled_atlas.png",
+  "palette_colors": 23,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "sled_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          50,
+          52
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

@@ -1,0 +1,43 @@
+{
+  "name": "bush_snowy",
+  "source": "bush_snowy.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 80,
+  "foot": [
+    40,
+    59
+  ],
+  "shadow": "bush_snowy_shadow.png",
+  "units_per_px": 0.0379675,
+  "footprint": [
+    2.7211,
+    1.8001
+  ],
+  "atlas": "bush_snowy_atlas.png",
+  "palette_colors": 25,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "bush_snowy_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          41,
+          46
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

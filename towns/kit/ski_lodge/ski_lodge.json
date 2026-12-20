@@ -1,0 +1,45 @@
+{
+  "name": "ski_lodge",
+  "source": "ski_lodge.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 456,
+  "foot": [
+    228,
+    362
+  ],
+  "shadow": "ski_lodge_shadow.png",
+  "units_per_px": 0.00291903,
+  "footprint": [
+    1.0207,
+    0.8636
+  ],
+  "atlas": "ski_lodge_atlas.png",
+  "palette_colors": 28,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "ski_lodge_static.png",
+      "qc": {
+        "clipped_frames": 2,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          408,
+          431
+        ]
+      }
+    }
+  },
+  "warnings": [
+    "static: 2 frame(s) touch the cell border (raise --margin or --cell)."
+  ]
+}

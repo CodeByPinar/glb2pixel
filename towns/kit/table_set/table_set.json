@@ -1,0 +1,43 @@
+{
+  "name": "table_set",
+  "source": "table_set.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 128,
+  "foot": [
+    64,
+    96
+  ],
+  "shadow": "table_set_shadow.png",
+  "units_per_px": 0.02094511,
+  "footprint": [
+    1.8981,
+    1.7517
+  ],
+  "atlas": "table_set_atlas.png",
+  "palette_colors": 27,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "table_set_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          62,
+          72
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

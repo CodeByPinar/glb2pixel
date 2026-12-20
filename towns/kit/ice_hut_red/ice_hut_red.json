@@ -1,0 +1,43 @@
+{
+  "name": "ice_hut_red",
+  "source": "ice_hut_red.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 192,
+  "foot": [
+    96,
+    152
+  ],
+  "shadow": "ice_hut_red_shadow.png",
+  "units_per_px": 0.00726878,
+  "footprint": [
+    0.9997,
+    0.7414
+  ],
+  "atlas": "ice_hut_red_atlas.png",
+  "palette_colors": 26,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "ice_hut_red_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          159,
+          178
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

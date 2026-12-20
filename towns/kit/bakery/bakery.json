@@ -1,0 +1,45 @@
+{
+  "name": "bakery",
+  "source": "bakery.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 432,
+  "foot": [
+    216,
+    349
+  ],
+  "shadow": "bakery_shadow.png",
+  "units_per_px": 0.00291903,
+  "footprint": [
+    0.7331,
+    0.7279
+  ],
+  "atlas": "bakery_atlas.png",
+  "palette_colors": 27,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "bakery_static.png",
+      "qc": {
+        "clipped_frames": 1,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          394,
+          421
+        ]
+      }
+    }
+  },
+  "warnings": [
+    "static: 1 frame(s) touch the cell border (raise --margin or --cell)."
+  ]
+}

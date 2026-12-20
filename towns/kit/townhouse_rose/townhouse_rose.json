@@ -1,0 +1,43 @@
+{
+  "name": "townhouse_rose",
+  "source": "townhouse_rose.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 544,
+  "foot": [
+    272,
+    471
+  ],
+  "shadow": "townhouse_rose_shadow.png",
+  "units_per_px": 0.00204413,
+  "footprint": [
+    0.3751,
+    0.5094
+  ],
+  "atlas": "townhouse_rose_atlas.png",
+  "palette_colors": 27,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "townhouse_rose_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          527,
+          528
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

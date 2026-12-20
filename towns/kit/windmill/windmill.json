@@ -1,0 +1,43 @@
+{
+  "name": "windmill",
+  "source": "windmill.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 456,
+  "foot": [
+    228,
+    396
+  ],
+  "shadow": "windmill_shadow.png",
+  "units_per_px": 0.00257302,
+  "footprint": [
+    0.6052,
+    0.5348
+  ],
+  "atlas": "windmill_atlas.png",
+  "palette_colors": 26,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "windmill_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          378,
+          445
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

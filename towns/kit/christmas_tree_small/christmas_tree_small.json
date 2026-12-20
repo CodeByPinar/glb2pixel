@@ -1,0 +1,43 @@
+{
+  "name": "christmas_tree_small",
+  "source": "christmas_tree.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 120,
+  "foot": [
+    60,
+    111
+  ],
+  "shadow": "christmas_tree_small_shadow.png",
+  "units_per_px": 0.00849888,
+  "footprint": [
+    0.7052,
+    0.6846
+  ],
+  "atlas": "christmas_tree_small_atlas.png",
+  "palette_colors": 28,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "christmas_tree_small_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          109,
+          111
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

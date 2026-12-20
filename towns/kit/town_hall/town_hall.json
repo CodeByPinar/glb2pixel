@@ -1,0 +1,43 @@
+{
+  "name": "town_hall",
+  "source": "town_hall.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 616,
+  "foot": [
+    308,
+    512
+  ],
+  "shadow": "town_hall_shadow.png",
+  "units_per_px": 0.00173993,
+  "footprint": [
+    0.5665,
+    0.4898
+  ],
+  "atlas": "town_hall_atlas.png",
+  "palette_colors": 28,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "town_hall_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          596,
+          602
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

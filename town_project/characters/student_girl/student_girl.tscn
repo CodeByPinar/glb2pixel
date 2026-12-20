@@ -1,0 +1,27 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="SpriteFrames" path="res://characters/student_girl/student_girl_frames.tres" id="1"]
+[ext_resource type="Script" path="res://characters/student_girl/character_directional.gd" id="2"]
+[ext_resource type="Texture2D" path="res://characters/student_girl/student_girl_shadow.png" id="3"]
+
+[sub_resource type="CircleShape2D" id="foot"]
+radius = 4.48
+
+[node name="StudentGirl" type="CharacterBody2D"]
+y_sort_enabled = true
+script = ExtResource("2")
+directions = PackedStringArray("S", "SE", "E", "NE", "N", "NW", "W", "SW")
+
+[node name="Shadow" type="Sprite2D" parent="."]
+modulate = Color(0.16, 0.12, 0.27, 0.32)
+texture_filter = 1
+texture = ExtResource("3")
+
+[node name="Foot" type="CollisionShape2D" parent="."]
+shape = SubResource("foot")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+sprite_frames = ExtResource("1")
+animation = &"idle_S"
+offset = Vector2(0, -22)

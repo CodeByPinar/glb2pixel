@@ -1,0 +1,43 @@
+{
+  "name": "alpine_inn",
+  "source": "alpine_inn.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 392,
+  "foot": [
+    196,
+    305
+  ],
+  "shadow": "alpine_inn_shadow.png",
+  "units_per_px": 0.00324957,
+  "footprint": [
+    0.8672,
+    0.8356
+  ],
+  "atlas": "alpine_inn_atlas.png",
+  "palette_colors": 28,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "alpine_inn_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          360,
+          384
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

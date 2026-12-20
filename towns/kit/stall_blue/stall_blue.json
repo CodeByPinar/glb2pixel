@@ -1,0 +1,43 @@
+{
+  "name": "stall_blue",
+  "source": "stall_blue.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 176,
+  "foot": [
+    88,
+    140
+  ],
+  "shadow": "stall_blue_shadow.png",
+  "units_per_px": 0.0075675,
+  "footprint": [
+    0.9247,
+    0.7466
+  ],
+  "atlas": "stall_blue_atlas.png",
+  "palette_colors": 28,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "stall_blue_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          169,
+          170
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

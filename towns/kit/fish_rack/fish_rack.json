@@ -1,0 +1,43 @@
+{
+  "name": "fish_rack",
+  "source": "fish_rack.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 184,
+  "foot": [
+    92,
+    138
+  ],
+  "shadow": "fish_rack_shadow.png",
+  "units_per_px": 0.00846632,
+  "footprint": [
+    1.4441,
+    0.7647
+  ],
+  "atlas": "fish_rack_atlas.png",
+  "palette_colors": 26,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "fish_rack_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          178,
+          178
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

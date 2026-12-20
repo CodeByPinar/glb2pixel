@@ -1,0 +1,43 @@
+{
+  "name": "townhouse_blue",
+  "source": "townhouse_blue.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 464,
+  "foot": [
+    232,
+    391
+  ],
+  "shadow": "townhouse_blue_shadow.png",
+  "units_per_px": 0.00250818,
+  "footprint": [
+    0.4603,
+    0.6251
+  ],
+  "atlas": "townhouse_blue_atlas.png",
+  "palette_colors": 28,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "townhouse_blue_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          448,
+          455
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

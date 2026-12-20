@@ -1,0 +1,12 @@
+{
+ "pass": true,
+ "errors": [],
+ "warnings": [
+  "the front of cottage_stone at [18.06, 15.62] cannot be reached"
+ ],
+ "props": 311,
+ "buildings": 30,
+ "walkable_pct": 75.7,
+ "reachable_pct_of_walkable": 100.0,
+ "backdrop": 635
+}

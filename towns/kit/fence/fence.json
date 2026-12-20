@@ -1,0 +1,43 @@
+{
+  "name": "fence",
+  "source": "fence.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 80,
+  "foot": [
+    40,
+    60
+  ],
+  "shadow": "fence_shadow.png",
+  "units_per_px": 0.02254805,
+  "footprint": [
+    2.0408,
+    0.2041
+  ],
+  "atlas": "fence_atlas.png",
+  "palette_colors": 24,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "fence_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          74,
+          74
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

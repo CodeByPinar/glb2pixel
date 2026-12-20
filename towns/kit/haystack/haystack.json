@@ -1,0 +1,43 @@
+{
+  "name": "haystack",
+  "source": "haystack.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 152,
+  "foot": [
+    76,
+    117
+  ],
+  "shadow": "haystack_shadow.png",
+  "units_per_px": 0.00789182,
+  "footprint": [
+    0.8448,
+    0.8883
+  ],
+  "atlas": "haystack_atlas.png",
+  "palette_colors": 27,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "haystack_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          138,
+          145
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

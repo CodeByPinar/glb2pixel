@@ -1,0 +1,58 @@
+{
+  "name": "viking",
+  "source": "viking.glb",
+  "view": "iso8",
+  "dirs": [
+    "S",
+    "SE",
+    "E",
+    "NE",
+    "N",
+    "NW",
+    "W",
+    "SW"
+  ],
+  "cell": 64,
+  "foot": [
+    32,
+    55
+  ],
+  "shadow": "viking_shadow.png",
+  "units_per_px": 0.018380609095872354,
+  "atlas": "viking_atlas.png",
+  "palette_colors": 24,
+  "outline": "tinted",
+  "clips": {
+    "idle": {
+      "row": 0,
+      "frames": 8,
+      "fps": 2.04,
+      "loop": true,
+      "sheet": "viking_idle.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          51,
+          59
+        ]
+      }
+    },
+    "walk": {
+      "row": 8,
+      "frames": 8,
+      "fps": 6.86,
+      "loop": true,
+      "sheet": "viking_walk.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          49,
+          58
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

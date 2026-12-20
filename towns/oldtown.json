@@ -1,0 +1,1825 @@
+{
+ "id": "oldtown",
+ "title": "Eski Sehir Yilbasi Pazari",
+ "size": [
+  53.0,
+  50.0
+ ],
+ "seed": 37,
+ "player": "mage_girl",
+ "paths": [
+  {
+   "points": [
+    [
+     0.5,
+     29.8
+    ],
+    [
+     21.0,
+     30.4
+    ]
+   ],
+   "width": 2.4
+  },
+  {
+   "points": [
+    [
+     28.0,
+     37.0
+    ],
+    [
+     29.2,
+     42.0
+    ],
+    [
+     52.5,
+     42.0
+    ]
+   ],
+   "width": 2.4
+  },
+  {
+   "points": [
+    [
+     33.0,
+     42.0
+    ],
+    [
+     33.0,
+     49.5
+    ]
+   ],
+   "width": 2.2
+  },
+  {
+   "points": [
+    [
+     28.0,
+     24.5
+    ],
+    [
+     28.0,
+     26.0
+    ]
+   ],
+   "width": 2.2
+  },
+  {
+   "points": [
+    [
+     35.4,
+     29.4
+    ],
+    [
+     39.4,
+     26.8
+    ],
+    [
+     41.4,
+     25.3
+    ]
+   ],
+   "width": 2.0
+  },
+  {
+   "points": [
+    [
+     44.6,
+     33.6
+    ],
+    [
+     42.6,
+     38.2
+    ],
+    [
+     42.6,
+     40.8
+    ]
+   ],
+   "width": 1.6
+  },
+  {
+   "points": [
+    [
+     0.5,
+     9.0
+    ],
+    [
+     52.5,
+     9.0
+    ]
+   ],
+   "width": 2.2
+  },
+  {
+   "points": [
+    [
+     8.0,
+     9.0
+    ],
+    [
+     8.0,
+     49.5
+    ]
+   ],
+   "width": 2.2
+  }
+ ],
+ "lakes": [
+  {
+   "center": [
+    51.0,
+    25.0
+   ],
+   "radius": [
+    10,
+    9
+   ],
+   "wobble": 0.09,
+   "phase": 2.6
+  }
+ ],
+ "ice_width": 3.0,
+ "streams": [
+  {
+   "points": [
+    [
+     43.5,
+     31.5
+    ],
+    [
+     40.0,
+     38.0
+    ],
+    [
+     40.0,
+     50.5
+    ]
+   ],
+   "width": 3.0
+  }
+ ],
+ "plazas": [
+  {
+   "center": [
+    28.0,
+    31.0
+   ],
+   "radius": [
+    7.6,
+    6.6
+   ]
+  },
+  {
+   "center": [
+    46.6,
+    46.4
+   ],
+   "radius": [
+    4.6,
+    3.2
+   ]
+  }
+ ],
+ "docks": [
+  {
+   "rect": [
+    41.2,
+    24.6,
+    46.4,
+    26.0
+   ]
+  }
+ ],
+ "spawn": [
+  28.0,
+  34.8
+ ],
+ "trails": 14,
+ "props": [
+  {
+   "model": "windmill",
+   "at": [
+    2.9,
+    5.45
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "townhouse_ochre",
+   "at": [
+    7.98,
+    5.0
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "bakery",
+   "at": [
+    13.23,
+    4.99
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "townhouse_blue",
+   "at": [
+    18.48,
+    5.0
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "town_hall",
+   "at": [
+    24.55,
+    4.64
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "townhouse_rose",
+   "at": [
+    30.63,
+    5.0
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "toy_shop",
+   "at": [
+    35.45,
+    5.14
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "townhouse_green",
+   "at": [
+    40.27,
+    5.0
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "timber_house_a",
+   "at": [
+    44.99,
+    5.34
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "townhouse_ochre",
+   "at": [
+    49.7,
+    5.0
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "townhouse_green",
+   "at": [
+    4.0,
+    12.63
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "toy_shop",
+   "at": [
+    4.14,
+    17.45
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "townhouse_rose",
+   "at": [
+    4.0,
+    22.27
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "bakery",
+   "at": [
+    3.99,
+    33.52
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "townhouse_blue",
+   "at": [
+    4.0,
+    38.78
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "timber_house_a",
+   "at": [
+    4.34,
+    43.49
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "clock_tower",
+   "at": [
+    28.0,
+    21.6
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "townhouse_ochre",
+   "at": [
+    19.6,
+    21.5
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "toy_shop",
+   "at": [
+    23.9,
+    21.9
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "townhouse_rose",
+   "at": [
+    32.3,
+    21.5
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "townhouse_green",
+   "at": [
+    36.3,
+    21.5
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "timber_house_a",
+   "at": [
+    40.3,
+    21.2
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "timber_house_a",
+   "at": [
+    32.4,
+    16.7
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "timber_house_a",
+   "at": [
+    37.6,
+    16.7
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "townhouse_rose",
+   "at": [
+    17.4,
+    16.6
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "timber_house_b",
+   "at": [
+    17.3,
+    35.4
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "townhouse_rose",
+   "at": [
+    17.4,
+    40.9
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "townhouse_green",
+   "at": [
+    17.4,
+    44.9
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "cafe",
+   "at": [
+    38.2,
+    33.4
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "townhouse_blue",
+   "at": [
+    47.0,
+    38.0
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "townhouse_ochre",
+   "at": [
+    50.9,
+    38.0
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "christmas_tree",
+   "at": [
+    28.0,
+    31.0
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "carousel",
+   "at": [
+    23.6,
+    34.4
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "fountain",
+   "at": [
+    32.6,
+    34.6
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "stall_blue",
+   "at": [
+    22.51,
+    29.16
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "market_stall",
+   "at": [
+    25.0,
+    26.7
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "stall_green",
+   "at": [
+    30.84,
+    26.62
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "market_stall",
+   "at": [
+    33.34,
+    28.87
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "stall_blue",
+   "at": [
+    33.8,
+    31.94
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "market_stall",
+   "at": [
+    28.92,
+    35.94
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "stall_green",
+   "at": [
+    35.6,
+    39.0
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "market_stall",
+   "at": [
+    32.4,
+    39.4
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "stall_blue",
+   "at": [
+    24.8,
+    39.6
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "market_stall",
+   "at": [
+    21.6,
+    39.0
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "nutcracker",
+   "at": [
+    26.3,
+    25.2
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "nutcracker",
+   "at": [
+    29.7,
+    25.2
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "sleigh",
+   "at": [
+    30.6,
+    28.4
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "gift_pile",
+   "at": [
+    29.8,
+    32.3
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "gift_pile",
+   "at": [
+    26.2,
+    29.6
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "gift_pile",
+   "at": [
+    27.0,
+    33.0
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "brazier",
+   "at": [
+    25.4,
+    31.6
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "brazier",
+   "at": [
+    30.8,
+    30.6
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "bench",
+   "at": [
+    26.4,
+    27.9
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "bench",
+   "at": [
+    30.2,
+    36.0
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "bench",
+   "at": [
+    22.6,
+    31.6
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "table_set",
+   "at": [
+    35.6,
+    37.0
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "table_set",
+   "at": [
+    33.6,
+    36.9
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "christmas_tree_small",
+   "at": [
+    31.6,
+    37.0
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "lantern",
+   "at": [
+    25.2,
+    36.6
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "lantern",
+   "at": [
+    34.4,
+    33.0
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "garland_poles",
+   "at": [
+    28.0,
+    27.4
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "garland_poles",
+   "at": [
+    24.4,
+    31.0
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "fishing_boat",
+   "at": [
+    45.2,
+    27.6
+   ],
+   "facing": "SW",
+   "afloat": true
+  },
+  {
+   "model": "rowboat",
+   "at": [
+    44.4,
+    23.4
+   ],
+   "facing": "SE",
+   "afloat": true
+  },
+  {
+   "model": "rowboat",
+   "at": [
+    40.0,
+    45.4
+   ],
+   "facing": "SE",
+   "afloat": true
+  },
+  {
+   "model": "ice_hut_teal",
+   "at": [
+    45.6,
+    20.4
+   ],
+   "facing": "SW",
+   "on_ice": true
+  },
+  {
+   "model": "crates",
+   "at": [
+    42.2,
+    25.3
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "lantern",
+   "at": [
+    46.0,
+    25.6
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "gazebo",
+   "at": [
+    46.6,
+    46.4
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "bench",
+   "at": [
+    43.4,
+    44.6
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "bench",
+   "at": [
+    49.6,
+    48.4
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "nutcracker",
+   "at": [
+    43.6,
+    48.2
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "brazier",
+   "at": [
+    49.8,
+    44.6
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "christmas_tree_small",
+   "at": [
+    50.4,
+    46.6
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "fence",
+   "at": [
+    37.9,
+    44.43
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "fence",
+   "at": [
+    37.9,
+    46.5
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "fence",
+   "at": [
+    37.9,
+    48.57
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "fence",
+   "at": [
+    37.9,
+    39.6
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "fence",
+   "at": [
+    42.1,
+    44.43
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "fence",
+   "at": [
+    42.1,
+    48.57
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "well",
+   "at": [
+    21.4,
+    27.2
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "snowman",
+   "at": [
+    35.6,
+    45.4
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "igloo",
+   "at": [
+    35.8,
+    48.0
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "sled",
+   "at": [
+    37.0,
+    44.2
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "log_pile",
+   "at": [
+    28.4,
+    48.6
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "barrels",
+   "at": [
+    41.6,
+    28.6
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "crates",
+   "at": [
+    43.2,
+    17.4
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "snowman",
+   "at": [
+    28.6,
+    44.6
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "haystack",
+   "at": [
+    30.0,
+    46.6
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "street_lamp",
+   "at": [
+    3.05,
+    28.12
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "street_lamp",
+   "at": [
+    12.94,
+    31.91
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "street_lamp",
+   "at": [
+    18.04,
+    28.56
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "street_lamp",
+   "at": [
+    26.88,
+    39.84
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "street_lamp",
+   "at": [
+    31.56,
+    43.75
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "street_lamp",
+   "at": [
+    36.56,
+    40.25
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "street_lamp",
+   "at": [
+    51.56,
+    43.75
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "street_lamp",
+   "at": [
+    31.35,
+    44.5
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "street_lamp",
+   "at": [
+    31.35,
+    49.5
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "street_lamp",
+   "at": [
+    38.34,
+    29.34
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "street_lamp",
+   "at": [
+    44.84,
+    36.43
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "street_lamp",
+   "at": [
+    3.0,
+    10.65
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "street_lamp",
+   "at": [
+    13.0,
+    10.65
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "street_lamp",
+   "at": [
+    18.0,
+    10.65
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "street_lamp",
+   "at": [
+    23.0,
+    10.65
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "street_lamp",
+   "at": [
+    28.0,
+    7.35
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "street_lamp",
+   "at": [
+    33.0,
+    10.65
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "street_lamp",
+   "at": [
+    38.0,
+    7.35
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "street_lamp",
+   "at": [
+    43.0,
+    10.65
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "street_lamp",
+   "at": [
+    48.0,
+    10.65
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "street_lamp",
+   "at": [
+    9.65,
+    11.5
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "street_lamp",
+   "at": [
+    9.65,
+    16.5
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "street_lamp",
+   "at": [
+    9.65,
+    21.5
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "street_lamp",
+   "at": [
+    9.65,
+    26.5
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "street_lamp",
+   "at": [
+    9.65,
+    31.5
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "street_lamp",
+   "at": [
+    9.65,
+    36.5
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "street_lamp",
+   "at": [
+    9.65,
+    41.5
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "street_lamp",
+   "at": [
+    9.65,
+    46.5
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "street_lamp",
+   "at": [
+    31.55,
+    36.28
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "street_lamp",
+   "at": [
+    22.56,
+    27.08
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "light_arch",
+   "at": [
+    21.2,
+    30.3
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "light_arch",
+   "at": [
+    28.6,
+    39.2
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "light_arch",
+   "at": [
+    33.0,
+    44.4
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "garland_poles",
+   "at": [
+    36.4,
+    42.0
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "garland_poles",
+   "at": [
+    46.6,
+    42.0
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "garland_poles",
+   "at": [
+    50.6,
+    42.0
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "barrels",
+   "at": [
+    4.0,
+    25.2
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "crates",
+   "at": [
+    2.45,
+    25.1
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "christmas_tree_small",
+   "at": [
+    5.75,
+    25.1
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "bush_snowy",
+   "at": [
+    5.75,
+    46.53
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "sled",
+   "at": [
+    3.13,
+    46.53
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "snowman",
+   "at": [
+    4.34,
+    46.63
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "log_pile",
+   "at": [
+    20.83,
+    24.95
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "snow_pile",
+   "at": [
+    22.36,
+    25.21
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "barrels",
+   "at": [
+    31.07,
+    24.95
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "crates",
+   "at": [
+    33.53,
+    24.95
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "christmas_tree_small",
+   "at": [
+    35.07,
+    24.95
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "bush_snowy",
+   "at": [
+    37.53,
+    24.95
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "sled",
+   "at": [
+    38.86,
+    24.31
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "snowman",
+   "at": [
+    40.74,
+    16.7
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "log_pile",
+   "at": [
+    40.64,
+    18.11
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "snow_pile",
+   "at": [
+    40.64,
+    15.49
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "barrels",
+   "at": [
+    20.33,
+    16.6
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "crates",
+   "at": [
+    16.17,
+    20.05
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "christmas_tree_small",
+   "at": [
+    20.23,
+    18.35
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "bush_snowy",
+   "at": [
+    20.85,
+    42.13
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "sled",
+   "at": [
+    19.15,
+    47.73
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "snowman",
+   "at": [
+    17.4,
+    47.83
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "log_pile",
+   "at": [
+    15.85,
+    47.73
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "bench",
+   "at": [
+    30.81,
+    45.34
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "lantern",
+   "at": [
+    29.91,
+    11.02
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "bush_snowy",
+   "at": [
+    30.4,
+    47.87
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "snowman",
+   "at": [
+    35.0,
+    44.11
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "christmas_tree_small",
+   "at": [
+    41.17,
+    27.88
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "barrels",
+   "at": [
+    11.45,
+    32.84
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "sled",
+   "at": [
+    33.66,
+    39.79
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "snow_pile",
+   "at": [
+    29.66,
+    44.03
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "bench",
+   "at": [
+    10.56,
+    42.62
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "lantern",
+   "at": [
+    10.28,
+    32.88
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "bush_snowy",
+   "at": [
+    40.06,
+    29.95
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "snowman",
+   "at": [
+    44.34,
+    39.57
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "christmas_tree_small",
+   "at": [
+    4.96,
+    27.82
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "barrels",
+   "at": [
+    50.87,
+    10.82
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "sled",
+   "at": [
+    5.9,
+    26.85
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "snow_pile",
+   "at": [
+    18.64,
+    27.3
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "bench",
+   "at": [
+    10.61,
+    15.06
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "lantern",
+   "at": [
+    24.89,
+    38.07
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "bush_snowy",
+   "at": [
+    30.59,
+    39.62
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "snowman",
+   "at": [
+    0.57,
+    10.84
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "christmas_tree_small",
+   "at": [
+    44.75,
+    38.45
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "barrels",
+   "at": [
+    25.99,
+    42.43
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "sled",
+   "at": [
+    11.14,
+    38.32
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "snow_pile",
+   "at": [
+    34.79,
+    26.85
+   ],
+   "facing": "SW"
+  },
+  {
+   "model": "cottage_blue",
+   "at": [
+    38.26,
+    11.99
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "cottage_stone",
+   "at": [
+    26.93,
+    17.36
+   ],
+   "facing": "SE"
+  },
+  {
+   "model": "cottage_blue",
+   "at": [
+    14.24,
+    23.59
+   ],
+   "facing": "SW"
+  }
+ ],
+ "scatter": [
+  {
+   "models": [
+    "bare_tree",
+    "pine_snowy",
+    "bare_tree",
+    "pine_small"
+   ],
+   "count": 26,
+   "region": [
+    41.0,
+    27.0,
+    52.6,
+    49.6
+   ],
+   "min_gap": 0.4,
+   "paving": 0.8
+  },
+  {
+   "models": [
+    "pine_tall",
+    "pine_snowy",
+    "pine_snowy"
+   ],
+   "count": 52,
+   "band": [
+    0.4,
+    6.0
+   ],
+   "min_gap": 0.3,
+   "paving": 0.4,
+   "keep_clear": []
+  },
+  {
+   "models": [
+    "pine_snowy",
+    "pine_small",
+    "bare_tree",
+    "pine_small"
+   ],
+   "count": 34,
+   "min_gap": 0.3,
+   "paving": 0.6,
+   "keep_clear": []
+  },
+  {
+   "models": [
+    "bush_snowy",
+    "rock_snowy",
+    "snow_pile",
+    "bush_snowy",
+    "pine_small"
+   ],
+   "count": 70,
+   "min_gap": 0.2,
+   "paving": 0.4,
+   "shore": 0.3
+  }
+ ],
+ "npcs": [
+  {
+   "character": "princess",
+   "at": [
+    30.6,
+    29.6
+   ],
+   "wander": 36
+  },
+  {
+   "character": "doctor",
+   "at": [
+    24.6,
+    31.4
+   ],
+   "wander": 36
+  },
+  {
+   "character": "granny",
+   "at": [
+    32.2,
+    31.4
+   ],
+   "wander": 36
+  },
+  {
+   "character": "bunny",
+   "at": [
+    29.2,
+    33.4
+   ],
+   "wander": 40
+  },
+  {
+   "character": "student_girl",
+   "at": [
+    37.5,
+    42.0
+   ],
+   "wander": 40
+  },
+  {
+   "character": "knight",
+   "at": [
+    28.0,
+    25.6
+   ],
+   "wander": 24
+  },
+  {
+   "character": "astronaut",
+   "at": [
+    33.0,
+    45.0
+   ],
+   "wander": 30
+  },
+  {
+   "character": "chef",
+   "at": [
+    26.4,
+    28.2
+   ],
+   "wander": 30
+  },
+  {
+   "character": "pirate",
+   "at": [
+    43.6,
+    25.3
+   ],
+   "wander": 20
+  },
+  {
+   "character": "student_boy",
+   "at": [
+    25.6,
+    35.8
+   ],
+   "wander": 36
+  },
+  {
+   "character": "ninja",
+   "at": [
+    21.8,
+    30.2
+   ],
+   "wander": 30
+  },
+  {
+   "character": "viking",
+   "at": [
+    46.6,
+    43.9
+   ],
+   "wander": 30
+  },
+  {
+   "character": "piglet",
+   "at": [
+    49.0,
+    42.0
+   ],
+   "wander": 30
+  },
+  {
+   "character": "explorer",
+   "at": [
+    31.2,
+    33.4
+   ],
+   "wander": 36
+  },
+  {
+   "character": "farmer",
+   "at": [
+    18.0,
+    30.0
+   ],
+   "wander": 30
+  },
+  {
+   "character": "ranger",
+   "at": [
+    21.0,
+    9.0
+   ],
+   "wander": 40
+  },
+  {
+   "character": "shiba_dog",
+   "at": [
+    41.0,
+    9.0
+   ],
+   "wander": 40
+  },
+  {
+   "character": "lamb",
+   "at": [
+    8.0,
+    20.0
+   ],
+   "wander": 40
+  },
+  {
+   "character": "calico_cat",
+   "at": [
+    8.0,
+    42.0
+   ],
+   "wander": 40
+  }
+ ],
+ "keep_clear": [
+  [
+   28.0,
+   31.0,
+   8.6
+  ]
+ ]
+}

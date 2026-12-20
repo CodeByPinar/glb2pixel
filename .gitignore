@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+work/
+pixel_chars/
+demo_project/
+.godot/
+*.blend1
+.DS_Store
+gallery_project/
+*_1080p.mp4

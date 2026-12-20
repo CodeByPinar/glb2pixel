@@ -1,0 +1,43 @@
+{
+  "name": "clock_tower",
+  "source": "clock_tower.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 544,
+  "foot": [
+    272,
+    480
+  ],
+  "shadow": "clock_tower_shadow.png",
+  "units_per_px": 0.0018569,
+  "footprint": [
+    0.3525,
+    0.3521
+  ],
+  "atlas": "clock_tower_atlas.png",
+  "palette_colors": 27,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "clock_tower_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          530,
+          534
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

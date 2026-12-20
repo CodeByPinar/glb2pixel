@@ -1,0 +1,43 @@
+{
+  "name": "light_arch",
+  "source": "light_arch.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 240,
+  "foot": [
+    120,
+    199
+  ],
+  "shadow": "light_arch_shadow.png",
+  "units_per_px": 0.00471757,
+  "footprint": [
+    0.9394,
+    0.1708
+  ],
+  "atlas": "light_arch_atlas.png",
+  "palette_colors": 26,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "light_arch_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          227,
+          229
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

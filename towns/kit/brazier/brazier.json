@@ -1,0 +1,43 @@
+{
+  "name": "brazier",
+  "source": "brazier.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 72,
+  "foot": [
+    36,
+    61
+  ],
+  "shadow": "brazier_shadow.png",
+  "units_per_px": 0.0153452,
+  "footprint": [
+    0.5248,
+    0.5518
+  ],
+  "atlas": "brazier_atlas.png",
+  "palette_colors": 27,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "brazier_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          65,
+          68
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

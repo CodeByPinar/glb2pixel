@@ -1,0 +1,43 @@
+{
+  "name": "barrels",
+  "source": "barrels.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 96,
+  "foot": [
+    48,
+    71
+  ],
+  "shadow": "barrels_shadow.png",
+  "units_per_px": 0.02482819,
+  "footprint": [
+    1.9337,
+    1.3388
+  ],
+  "atlas": "barrels_atlas.png",
+  "palette_colors": 27,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "barrels_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          60,
+          76
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

@@ -1,0 +1,43 @@
+{
+  "name": "gift_pile",
+  "source": "gift_pile.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 96,
+  "foot": [
+    48,
+    73
+  ],
+  "shadow": "gift_pile_shadow.png",
+  "units_per_px": 0.02455232,
+  "footprint": [
+    1.5885,
+    1.516
+  ],
+  "atlas": "gift_pile_atlas.png",
+  "palette_colors": 28,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "gift_pile_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          51,
+          68
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

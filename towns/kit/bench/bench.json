@@ -1,0 +1,43 @@
+{
+  "name": "bench",
+  "source": "bench.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 88,
+  "foot": [
+    44,
+    67
+  ],
+  "shadow": "bench_shadow.png",
+  "units_per_px": 0.02326009,
+  "footprint": [
+    1.7861,
+    0.7454
+  ],
+  "atlas": "bench_atlas.png",
+  "palette_colors": 28,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "bench_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          64,
+          72
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

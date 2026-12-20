@@ -1,0 +1,43 @@
+{
+  "name": "yayla_house_a",
+  "source": "yayla_house_a.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 448,
+  "foot": [
+    224,
+    358
+  ],
+  "shadow": "yayla_house_a_shadow.png",
+  "units_per_px": 0.00326397,
+  "footprint": [
+    1.0712,
+    0.9743
+  ],
+  "atlas": "yayla_house_a_atlas.png",
+  "palette_colors": 28,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "yayla_house_a_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          350,
+          397
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

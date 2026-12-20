@@ -1,0 +1,43 @@
+{
+  "name": "rowboat",
+  "source": "rowboat.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 96,
+  "foot": [
+    48,
+    90
+  ],
+  "shadow": "rowboat_shadow.png",
+  "units_per_px": 0.01699776,
+  "footprint": [
+    0.7652,
+    1.6162
+  ],
+  "atlas": "rowboat_atlas.png",
+  "palette_colors": 28,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "rowboat_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          54,
+          72
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

@@ -1,0 +1,43 @@
+{
+  "name": "rorbu_yellow",
+  "source": "rorbu_yellow.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 344,
+  "foot": [
+    172,
+    263
+  ],
+  "shadow": "rorbu_yellow_shadow.png",
+  "units_per_px": 0.00411262,
+  "footprint": [
+    0.9297,
+    0.9956
+  ],
+  "atlas": "rorbu_yellow_atlas.png",
+  "palette_colors": 27,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "rorbu_yellow_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          315,
+          316
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

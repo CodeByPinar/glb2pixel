@@ -1,0 +1,763 @@
+{
+ "prompt_negative": "ground, terrain, base plate, pedestal, people, characters, text, letters, realistic, photorealistic, thin fragile parts",
+ "px_per_m": 45.25,
+ "models": [
+  {
+   "id": "pine_snowy",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 3.6,
+   "prompt": "Cute stylized toy-like 3D game asset: a snow-covered pine tree with thick layered branches and a short brown trunk. Winter Christmas theme, fresh snow on top. Chunky simple shapes, bold flat colors, smooth rounded forms, no fine detail. Single isolated object."
+  },
+  {
+   "id": "christmas_tree",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 5.2,
+   "prompt": "Cute stylized toy-like 3D game asset: a large decorated Christmas tree with red and gold baubles, string lights and a gold star on top. Winter Christmas theme, fresh snow on top. Chunky simple shapes, bold flat colors, smooth rounded forms, no fine detail. Single isolated object."
+  },
+  {
+   "id": "street_lamp",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 2.6,
+   "prompt": "Cute stylized toy-like 3D game asset: an old-fashioned black iron street lamp with a warm glowing lantern, a green wreath and a red bow. Winter Christmas theme, fresh snow on top. Chunky simple shapes, bold flat colors, smooth rounded forms, no fine detail. Single isolated object."
+  },
+  {
+   "id": "bench",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 0.95,
+   "prompt": "Cute stylized toy-like 3D game asset: a wooden park bench with black iron legs and snow on the seat and backrest. Winter Christmas theme, fresh snow on top. Chunky simple shapes, bold flat colors, smooth rounded forms, no fine detail. Single isolated object."
+  },
+  {
+   "id": "snowman",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 1.6,
+   "prompt": "Cute stylized toy-like 3D game asset: a round snowman with a carrot nose, red scarf, black top hat and stick arms. Winter Christmas theme, fresh snow on top. Chunky simple shapes, bold flat colors, smooth rounded forms, no fine detail. Single isolated object."
+  },
+  {
+   "id": "gift_pile",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 0.9,
+   "prompt": "Cute stylized toy-like 3D game asset: a pile of wrapped Christmas gift boxes in red, green and gold with ribbons and bows. Winter Christmas theme, fresh snow on top. Chunky simple shapes, bold flat colors, smooth rounded forms, no fine detail. Single isolated object."
+  },
+  {
+   "id": "market_stall",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 2.7,
+   "prompt": "Cute stylized toy-like 3D game asset: a small wooden Christmas market stall with a red and white striped canopy, garlands, lanterns and a counter full of treats. Winter Christmas theme, fresh snow on top. Chunky simple shapes, bold flat colors, smooth rounded forms, no fine detail. Single isolated object."
+  },
+  {
+   "id": "rowboat",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 1.3,
+   "prompt": "Cute stylized toy-like 3D game asset: a small wooden rowboat with two oars resting inside, snow on the seats. Winter Christmas theme, fresh snow on top. Chunky simple shapes, bold flat colors, smooth rounded forms, no fine detail. Single isolated object."
+  },
+  {
+   "id": "chalet_a",
+   "set": "alpine",
+   "kind": "building",
+   "height_m": 5.2,
+   "prompt": "Cute stylized toy-like 3D game building: a two-storey alpine wooden chalet on a stone base, wide overhanging gable roof, carved balcony with garlands, stone chimney, covered entrance porch. Thick fresh snow on the roof, warm glowing yellow windows, Christmas wreath and string lights. Chunky simple shapes, bold flat colors, smooth rounded forms, no fine detail. Single isolated building."
+  },
+  {
+   "id": "chalet_b",
+   "set": "alpine",
+   "kind": "building",
+   "height_m": 4.2,
+   "prompt": "Cute stylized toy-like 3D game building: a small L-shaped alpine log cabin with a covered porch, a stone chimney and a firewood stack against the wall. Thick fresh snow on the roof, warm glowing yellow windows, Christmas wreath and string lights. Chunky simple shapes, bold flat colors, smooth rounded forms, no fine detail. Single isolated building."
+  },
+  {
+   "id": "alpine_church",
+   "set": "alpine",
+   "kind": "building",
+   "height_m": 8.5,
+   "prompt": "Cute stylized toy-like 3D game building: a small alpine stone chapel with a tall pointed steeple and bell, arched wooden door, round stained glass window. Thick fresh snow on the roof, warm glowing yellow windows, Christmas wreath and string lights. Chunky simple shapes, bold flat colors, smooth rounded forms, no fine detail. Single isolated building."
+  },
+  {
+   "id": "alpine_inn",
+   "set": "alpine",
+   "kind": "building",
+   "height_m": 6.8,
+   "prompt": "Cute stylized toy-like 3D game building: a three-storey alpine guesthouse inn with timber balconies, dormer windows, a hanging wooden sign bracket, lanterns by the door. Thick fresh snow on the roof, warm glowing yellow windows, Christmas wreath and string lights. Chunky simple shapes, bold flat colors, smooth rounded forms, no fine detail. Single isolated building."
+  },
+  {
+   "id": "rorbu_red",
+   "set": "nordic",
+   "kind": "building",
+   "height_m": 4.4,
+   "prompt": "Cute stylized toy-like 3D game building: a red Norwegian fisherman cabin standing on wooden stilts with white window frames, a small deck and a ladder. Thick fresh snow on the roof, warm glowing yellow windows, Christmas wreath and string lights. Chunky simple shapes, bold flat colors, smooth rounded forms, no fine detail. Single isolated building."
+  },
+  {
+   "id": "rorbu_yellow",
+   "set": "nordic",
+   "kind": "building",
+   "height_m": 4.8,
+   "prompt": "Cute stylized toy-like 3D game building: a mustard yellow Nordic harbor house with white trim, a steep gable roof, a stone chimney and a small front porch. Thick fresh snow on the roof, warm glowing yellow windows, Christmas wreath and string lights. Chunky simple shapes, bold flat colors, smooth rounded forms, no fine detail. Single isolated building."
+  },
+  {
+   "id": "lighthouse",
+   "set": "nordic",
+   "kind": "building",
+   "height_m": 9.5,
+   "prompt": "Cute stylized toy-like 3D game building: a short stout white lighthouse with red stripes, a glowing lantern room, a round gallery railing and a small attached keeper's hut. Thick fresh snow on the roof, warm glowing yellow windows, Christmas wreath and string lights. Chunky simple shapes, bold flat colors, smooth rounded forms, no fine detail. Single isolated building."
+  },
+  {
+   "id": "boathouse",
+   "set": "nordic",
+   "kind": "building",
+   "height_m": 4.2,
+   "prompt": "Cute stylized toy-like 3D game building: a blue wooden boathouse fish shop with wide double doors, hanging nets and buoys, barrels and crates by the wall. Thick fresh snow on the roof, warm glowing yellow windows, Christmas wreath and string lights. Chunky simple shapes, bold flat colors, smooth rounded forms, no fine detail. Single isolated building."
+  },
+  {
+   "id": "timber_house_a",
+   "set": "oldtown",
+   "kind": "building",
+   "height_m": 6.5,
+   "prompt": "Cute stylized toy-like 3D game building: a tall narrow three-storey half-timbered town house with an overhanging upper floor, a steep roof with dormers and a shop front with an awning. Thick fresh snow on the roof, warm glowing yellow windows, Christmas wreath and string lights. Chunky simple shapes, bold flat colors, smooth rounded forms, no fine detail. Single isolated building."
+  },
+  {
+   "id": "timber_house_b",
+   "set": "oldtown",
+   "kind": "building",
+   "height_m": 5.6,
+   "prompt": "Cute stylized toy-like 3D game building: a wide two-storey half-timbered bakery with a bay window, a stepped gable, flower boxes with pine branches and a striped awning. Thick fresh snow on the roof, warm glowing yellow windows, Christmas wreath and string lights. Chunky simple shapes, bold flat colors, smooth rounded forms, no fine detail. Single isolated building."
+  },
+  {
+   "id": "clock_tower",
+   "set": "oldtown",
+   "kind": "building",
+   "height_m": 10.5,
+   "prompt": "Cute stylized toy-like 3D game building: a stone medieval town clock tower with a big round clock face, an arched gateway at the base and a pointed copper roof. Thick fresh snow on the roof, warm glowing yellow windows, Christmas wreath and string lights. Chunky simple shapes, bold flat colors, smooth rounded forms, no fine detail. Single isolated building."
+  },
+  {
+   "id": "cafe",
+   "set": "oldtown",
+   "kind": "building",
+   "height_m": 4.6,
+   "prompt": "Cute stylized toy-like 3D game building: a cosy corner cafe with large arched windows, a rounded corner entrance, a striped awning and two outdoor lanterns. Thick fresh snow on the roof, warm glowing yellow windows, Christmas wreath and string lights. Chunky simple shapes, bold flat colors, smooth rounded forms, no fine detail. Single isolated building."
+  },
+  {
+   "id": "carousel",
+   "set": "oldtown",
+   "kind": "prop",
+   "height_m": 4.4,
+   "prompt": "Cute stylized toy-like 3D game asset: a small Christmas carousel merry-go-round with a red and gold striped canopy, wooden horses and string lights. Winter Christmas theme, fresh snow on top. Chunky simple shapes, bold flat colors, smooth rounded forms, no fine detail. Single isolated object."
+  },
+  {
+   "id": "yayla_house_a",
+   "set": "yayla",
+   "kind": "building",
+   "height_m": 5.0,
+   "prompt": "Cute stylized toy-like 3D game building: a two-storey Black Sea highland house with a stone ground floor, dark timber upper floor with a wide wooden balcony and a broad hipped roof. Thick fresh snow on the roof, warm glowing yellow windows, Christmas wreath and string lights. Chunky simple shapes, bold flat colors, smooth rounded forms, no fine detail. Single isolated building."
+  },
+  {
+   "id": "yayla_house_b",
+   "set": "yayla",
+   "kind": "building",
+   "height_m": 4.0,
+   "prompt": "Cute stylized toy-like 3D game building: a small highland log cottage raised on stone corner posts with a wooden staircase, a balcony and a chimney. Thick fresh snow on the roof, warm glowing yellow windows, Christmas wreath and string lights. Chunky simple shapes, bold flat colors, smooth rounded forms, no fine detail. Single isolated building."
+  },
+  {
+   "id": "tea_house",
+   "set": "yayla",
+   "kind": "building",
+   "height_m": 4.0,
+   "prompt": "Cute stylized toy-like 3D game building: an open-sided wooden lakeside tea house pavilion with a hipped roof, wooden railings, low tables with stools and hanging lanterns. Thick fresh snow on the roof, warm glowing yellow windows, Christmas wreath and string lights. Chunky simple shapes, bold flat colors, smooth rounded forms, no fine detail. Single isolated building."
+  },
+  {
+   "id": "village_mosque",
+   "set": "yayla",
+   "kind": "building",
+   "height_m": 7.5,
+   "prompt": "Cute stylized toy-like 3D game building: a small stone village mosque with a low dome, a single slender minaret, arched windows and a wooden porch. Thick fresh snow on the roof, warm glowing yellow windows, Christmas wreath and string lights. Chunky simple shapes, bold flat colors, smooth rounded forms, no fine detail. Single isolated building."
+  },
+  {
+   "id": "pine_small",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 2.4,
+   "source": "pine_snowy at another size",
+   "glb": "pine_snowy"
+  },
+  {
+   "id": "pine_tall",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 5.2,
+   "source": "pine_snowy at another size",
+   "glb": "pine_snowy"
+  },
+  {
+   "id": "christmas_tree_small",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 2.6,
+   "source": "christmas_tree at another size",
+   "glb": "christmas_tree",
+   "light": [
+    0.5,
+    1.1,
+    0.8,
+    [
+     1.0,
+     0.82,
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "fence",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 1.0,
+   "source": "make_building.py",
+   "solid": 1.0
+  },
+  {
+   "id": "stone_wall",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 1.0,
+   "source": "make_building.py",
+   "solid": 1.0
+  },
+  {
+   "id": "rink_fence",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 1.0,
+   "source": "make_building.py",
+   "solid": 1.0
+  },
+  {
+   "id": "log_pile",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "barrels",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "crates",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "sled",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "well",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "signpost",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "ski_rack",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "bush_snowy",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "rock_snowy",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "bare_tree",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "snow_pile",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "haystack",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "sleigh",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "nutcracker",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "fountain",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "beehives",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "cesme",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "buoy_pile",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "fish_rack",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "brazier",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 1.0,
+   "source": "make_building.py",
+   "light": [
+    0.75,
+    1.5,
+    1.2,
+    [
+     1.0,
+     0.6,
+     0.2
+    ]
+   ]
+  },
+  {
+   "id": "lantern",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 1.0,
+   "source": "make_building.py",
+   "light": [
+    0.8,
+    0.9,
+    0.95,
+    [
+     1.0,
+     0.82,
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "table_set",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 1.0,
+   "source": "make_building.py",
+   "light": [
+    0.85,
+    0.7,
+    0.6,
+    [
+     1.0,
+     0.82,
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "igloo",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 1.0,
+   "source": "make_building.py",
+   "solid": 0.75,
+   "light": [
+    0.3,
+    0.9,
+    0.6,
+    [
+     1.0,
+     0.82,
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "light_arch",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 1.0,
+   "source": "make_building.py",
+   "walk_under": true,
+   "solid": 0.1,
+   "light": [
+    0.62,
+    1.6,
+    0.85,
+    [
+     1.0,
+     0.82,
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "garland_poles",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 1.0,
+   "source": "make_building.py",
+   "walk_under": true,
+   "solid": 0.1,
+   "light": [
+    0.78,
+    1.5,
+    0.7,
+    [
+     1.0,
+     0.82,
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "gazebo",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 1.0,
+   "source": "make_building.py",
+   "solid": 0.8,
+   "light": [
+    0.5,
+    2.2,
+    0.95,
+    [
+     1.0,
+     0.82,
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "stall_blue",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 1.0,
+   "source": "make_building.py",
+   "light": [
+    0.4,
+    1.8,
+    0.9,
+    [
+     1.0,
+     0.82,
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "stall_green",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 1.0,
+   "source": "make_building.py",
+   "light": [
+    0.4,
+    1.8,
+    0.9,
+    [
+     1.0,
+     0.82,
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "ice_hut_red",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 1.0,
+   "source": "make_building.py",
+   "solid": 0.7,
+   "light": [
+    0.4,
+    1.2,
+    0.7,
+    [
+     1.0,
+     0.82,
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "ice_hut_teal",
+   "set": "shared",
+   "kind": "prop",
+   "height_m": 1.0,
+   "source": "make_building.py",
+   "solid": 0.7,
+   "light": [
+    0.4,
+    1.2,
+    0.7,
+    [
+     1.0,
+     0.82,
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "fishing_boat",
+   "set": "nordic",
+   "kind": "prop",
+   "height_m": 1.0,
+   "source": "make_building.py",
+   "solid": 0.8,
+   "light": [
+    0.5,
+    1.5,
+    0.7,
+    [
+     1.0,
+     0.82,
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "rorbu_small",
+   "set": "nordic",
+   "kind": "building",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "sjohus",
+   "set": "nordic",
+   "kind": "building",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "alpine_barn",
+   "set": "alpine",
+   "kind": "building",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "townhouse_blue",
+   "set": "oldtown",
+   "kind": "building",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "townhouse_ochre",
+   "set": "oldtown",
+   "kind": "building",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "townhouse_green",
+   "set": "oldtown",
+   "kind": "building",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "townhouse_rose",
+   "set": "oldtown",
+   "kind": "building",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "serender",
+   "set": "yayla",
+   "kind": "building",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "yayla_hut",
+   "set": "yayla",
+   "kind": "building",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "cottage_red",
+   "set": "nordic",
+   "kind": "building",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "cottage_blue",
+   "set": "shared",
+   "kind": "building",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "cottage_log",
+   "set": "alpine",
+   "kind": "building",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "cottage_stone",
+   "set": "yayla",
+   "kind": "building",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "bakery",
+   "set": "oldtown",
+   "kind": "building",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "toy_shop",
+   "set": "oldtown",
+   "kind": "building",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "town_hall",
+   "set": "oldtown",
+   "kind": "building",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "chapel_white",
+   "set": "nordic",
+   "kind": "building",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "windmill",
+   "set": "oldtown",
+   "kind": "building",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "smithy",
+   "set": "shared",
+   "kind": "building",
+   "height_m": 1.0,
+   "source": "make_building.py",
+   "light": [
+    0.3,
+    2.4,
+    1.0,
+    [
+     1.0,
+     0.62,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "fish_hall",
+   "set": "nordic",
+   "kind": "building",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "harbour_office",
+   "set": "nordic",
+   "kind": "building",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "ski_lodge",
+   "set": "alpine",
+   "kind": "building",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "konak",
+   "set": "yayla",
+   "kind": "building",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  },
+  {
+   "id": "watermill",
+   "set": "yayla",
+   "kind": "building",
+   "height_m": 1.0,
+   "source": "make_building.py"
+  }
+ ]
+}

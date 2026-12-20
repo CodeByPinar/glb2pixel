@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "errors": [],
+ "warnings": [
+  "the front of townhouse_ochre at [19.6, 21.5] cannot be reached",
+  "the front of timber_house_a at [32.4, 16.7] cannot be reached",
+  "the front of timber_house_a at [37.6, 16.7] cannot be reached"
+ ],
+ "props": 286,
+ "buildings": 34,
+ "walkable_pct": 68.5,
+ "reachable_pct_of_walkable": 100.0,
+ "backdrop": 614
+}

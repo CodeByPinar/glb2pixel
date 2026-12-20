@@ -1,0 +1,10 @@
+{
+ "pass": true,
+ "errors": [],
+ "warnings": [],
+ "props": 282,
+ "buildings": 38,
+ "walkable_pct": 64.1,
+ "reachable_pct_of_walkable": 100.0,
+ "backdrop": 591
+}

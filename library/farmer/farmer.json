@@ -1,0 +1,58 @@
+{
+  "name": "farmer",
+  "source": "farmer.glb",
+  "view": "iso8",
+  "dirs": [
+    "S",
+    "SE",
+    "E",
+    "NE",
+    "N",
+    "NW",
+    "W",
+    "SW"
+  ],
+  "cell": 64,
+  "foot": [
+    32,
+    56
+  ],
+  "shadow": "farmer_shadow.png",
+  "units_per_px": 0.018441352371542048,
+  "atlas": "farmer_atlas.png",
+  "palette_colors": 24,
+  "outline": "tinted",
+  "clips": {
+    "idle": {
+      "row": 0,
+      "frames": 8,
+      "fps": 2.04,
+      "loop": true,
+      "sheet": "farmer_idle.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          52,
+          56
+        ]
+      }
+    },
+    "walk": {
+      "row": 8,
+      "frames": 8,
+      "fps": 6.86,
+      "loop": true,
+      "sheet": "farmer_walk.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          52,
+          59
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

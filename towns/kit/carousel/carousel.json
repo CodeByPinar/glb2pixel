@@ -1,0 +1,43 @@
+{
+  "name": "carousel",
+  "source": "carousel.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 272,
+  "foot": [
+    136,
+    216
+  ],
+  "shadow": "carousel_shadow.png",
+  "units_per_px": 0.00433276,
+  "footprint": [
+    1.0981,
+    1.0981
+  ],
+  "atlas": "carousel_atlas.png",
+  "palette_colors": 26,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "carousel_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          254,
+          259
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

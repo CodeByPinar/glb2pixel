@@ -1,0 +1,43 @@
+{
+  "name": "harbour_office",
+  "source": "harbour_office.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 496,
+  "foot": [
+    248,
+    416
+  ],
+  "shadow": "harbour_office_shadow.png",
+  "units_per_px": 0.00215581,
+  "footprint": [
+    0.5264,
+    0.4878
+  ],
+  "atlas": "harbour_office_atlas.png",
+  "palette_colors": 26,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "harbour_office_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          478,
+          483
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

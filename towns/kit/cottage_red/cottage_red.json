@@ -1,0 +1,43 @@
+{
+  "name": "cottage_red",
+  "source": "cottage_red.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 296,
+  "foot": [
+    148,
+    231
+  ],
+  "shadow": "cottage_red_shadow.png",
+  "units_per_px": 0.00453739,
+  "footprint": [
+    0.9071,
+    0.83
+  ],
+  "atlas": "cottage_red_atlas.png",
+  "palette_colors": 27,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "cottage_red_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          271,
+          283
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

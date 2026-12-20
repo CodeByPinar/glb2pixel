@@ -1,0 +1,43 @@
+{
+  "name": "fishing_boat",
+  "source": "fishing_boat.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 224,
+  "foot": [
+    112,
+    180
+  ],
+  "shadow": "fishing_boat_shadow.png",
+  "units_per_px": 0.00635887,
+  "footprint": [
+    1.341,
+    0.5583
+  ],
+  "atlas": "fishing_boat_atlas.png",
+  "palette_colors": 26,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "fishing_boat_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          157,
+          188
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

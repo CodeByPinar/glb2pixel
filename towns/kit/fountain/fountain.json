@@ -1,0 +1,43 @@
+{
+  "name": "fountain",
+  "source": "fountain.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 176,
+  "foot": [
+    88,
+    137
+  ],
+  "shadow": "fountain_shadow.png",
+  "units_per_px": 0.00856476,
+  "footprint": [
+    1.3331,
+    1.4788
+  ],
+  "atlas": "fountain_atlas.png",
+  "palette_colors": 28,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "fountain_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          139,
+          139
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

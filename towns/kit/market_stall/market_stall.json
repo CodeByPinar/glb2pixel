@@ -1,0 +1,43 @@
+{
+  "name": "market_stall",
+  "source": "market_stall.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 168,
+  "foot": [
+    84,
+    131
+  ],
+  "shadow": "market_stall_shadow.png",
+  "units_per_px": 0.00818411,
+  "footprint": [
+    0.927,
+    0.9799
+  ],
+  "atlas": "market_stall_atlas.png",
+  "palette_colors": 28,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "market_stall_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          154,
+          159
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

@@ -1,0 +1,43 @@
+{
+  "name": "chapel_white",
+  "source": "chapel_white.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 520,
+  "foot": [
+    260,
+    432
+  ],
+  "shadow": "chapel_white_shadow.png",
+  "units_per_px": 0.00218783,
+  "footprint": [
+    0.4433,
+    0.6787
+  ],
+  "atlas": "chapel_white_atlas.png",
+  "palette_colors": 27,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "chapel_white_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          429,
+          515
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

@@ -1,0 +1,43 @@
+{
+  "name": "log_pile",
+  "source": "log_pile.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 104,
+  "foot": [
+    52,
+    79
+  ],
+  "shadow": "log_pile_shadow.png",
+  "units_per_px": 0.02137049,
+  "footprint": [
+    2.0942,
+    1.0931
+  ],
+  "atlas": "log_pile_atlas.png",
+  "palette_colors": 27,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "log_pile_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          72,
+          76
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

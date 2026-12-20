@@ -1,0 +1,43 @@
+{
+  "name": "beehives",
+  "source": "beehives.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 136,
+  "foot": [
+    68,
+    104
+  ],
+  "shadow": "beehives_shadow.png",
+  "units_per_px": 0.0212472,
+  "footprint": [
+    3.1731,
+    0.5769
+  ],
+  "atlas": "beehives_atlas.png",
+  "palette_colors": 24,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "beehives_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          101,
+          101
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

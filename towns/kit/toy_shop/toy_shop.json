@@ -1,0 +1,43 @@
+{
+  "name": "toy_shop",
+  "source": "toy_shop.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 400,
+  "foot": [
+    200,
+    320
+  ],
+  "shadow": "toy_shop_shadow.png",
+  "units_per_px": 0.0031694,
+  "footprint": [
+    0.6724,
+    0.7479
+  ],
+  "atlas": "toy_shop_atlas.png",
+  "palette_colors": 27,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "toy_shop_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          379,
+          393
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

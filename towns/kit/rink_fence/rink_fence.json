@@ -1,0 +1,43 @@
+{
+  "name": "rink_fence",
+  "source": "rink_fence.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 80,
+  "foot": [
+    40,
+    60
+  ],
+  "shadow": "rink_fence_shadow.png",
+  "units_per_px": 0.03156727,
+  "footprint": [
+    2.8571,
+    0.1714
+  ],
+  "atlas": "rink_fence_atlas.png",
+  "palette_colors": 24,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "rink_fence_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          63,
+          63
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

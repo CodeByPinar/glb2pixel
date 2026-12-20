@@ -1,0 +1,43 @@
+{
+  "name": "sleigh",
+  "source": "sleigh.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 128,
+  "foot": [
+    64,
+    94
+  ],
+  "shadow": "sleigh_shadow.png",
+  "units_per_px": 0.01262691,
+  "footprint": [
+    1.5424,
+    0.6322
+  ],
+  "atlas": "sleigh_atlas.png",
+  "palette_colors": 27,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "sleigh_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          99,
+          115
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

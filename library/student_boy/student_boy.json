@@ -1,0 +1,58 @@
+{
+  "name": "student_boy",
+  "source": "student_boy.glb",
+  "view": "iso8",
+  "dirs": [
+    "S",
+    "SE",
+    "E",
+    "NE",
+    "N",
+    "NW",
+    "W",
+    "SW"
+  ],
+  "cell": 64,
+  "foot": [
+    32,
+    55
+  ],
+  "shadow": "student_boy_shadow.png",
+  "units_per_px": 0.017454818705163123,
+  "atlas": "student_boy_atlas.png",
+  "palette_colors": 24,
+  "outline": "tinted",
+  "clips": {
+    "idle": {
+      "row": 0,
+      "frames": 8,
+      "fps": 2.06,
+      "loop": true,
+      "sheet": "student_boy_idle.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          53,
+          57
+        ]
+      }
+    },
+    "walk": {
+      "row": 8,
+      "frames": 8,
+      "fps": 6.86,
+      "loop": true,
+      "sheet": "student_boy_walk.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          51,
+          58
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

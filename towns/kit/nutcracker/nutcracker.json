@@ -1,0 +1,43 @@
+{
+  "name": "nutcracker",
+  "source": "nutcracker.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 144,
+  "foot": [
+    72,
+    127
+  ],
+  "shadow": "nutcracker_shadow.png",
+  "units_per_px": 0.00775336,
+  "footprint": [
+    0.4,
+    0.2456
+  ],
+  "atlas": "nutcracker_atlas.png",
+  "palette_colors": 25,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "nutcracker_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          130,
+          131
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

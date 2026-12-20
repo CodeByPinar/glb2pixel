@@ -1,0 +1,43 @@
+{
+  "name": "smithy",
+  "source": "smithy.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 328,
+  "foot": [
+    164,
+    259
+  ],
+  "shadow": "smithy_shadow.png",
+  "units_per_px": 0.00411491,
+  "footprint": [
+    0.9656,
+    0.8965
+  ],
+  "atlas": "smithy_atlas.png",
+  "palette_colors": 28,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "smithy_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          277,
+          320
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

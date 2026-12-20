@@ -1,0 +1,43 @@
+{
+  "name": "stone_wall",
+  "source": "stone_wall.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 88,
+  "foot": [
+    44,
+    65
+  ],
+  "shadow": "stone_wall_shadow.png",
+  "units_per_px": 0.02694767,
+  "footprint": [
+    2.439,
+    0.6098
+  ],
+  "atlas": "stone_wall_atlas.png",
+  "palette_colors": 23,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "stone_wall_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          73,
+          73
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

@@ -1,0 +1,58 @@
+{
+  "name": "shiba_dog",
+  "source": "shiba_dog.glb",
+  "view": "iso8",
+  "dirs": [
+    "S",
+    "SE",
+    "E",
+    "NE",
+    "N",
+    "NW",
+    "W",
+    "SW"
+  ],
+  "cell": 64,
+  "foot": [
+    32,
+    54
+  ],
+  "shadow": "shiba_dog_shadow.png",
+  "units_per_px": 0.018644063771857143,
+  "atlas": "shiba_dog_atlas.png",
+  "palette_colors": 24,
+  "outline": "tinted",
+  "clips": {
+    "idle": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "shiba_dog_idle.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          50,
+          59
+        ]
+      }
+    },
+    "walk": {
+      "row": 8,
+      "frames": 8,
+      "fps": 9.14,
+      "loop": true,
+      "sheet": "shiba_dog_walk.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          48,
+          59
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

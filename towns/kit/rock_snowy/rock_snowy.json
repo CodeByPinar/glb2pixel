@@ -1,0 +1,43 @@
+{
+  "name": "rock_snowy",
+  "source": "rock_snowy.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 80,
+  "foot": [
+    40,
+    58
+  ],
+  "shadow": "rock_snowy_shadow.png",
+  "units_per_px": 0.03298073,
+  "footprint": [
+    2.089,
+    1.7313
+  ],
+  "atlas": "rock_snowy_atlas.png",
+  "palette_colors": 27,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "rock_snowy_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          46,
+          51
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

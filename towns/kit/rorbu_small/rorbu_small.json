@@ -1,0 +1,43 @@
+{
+  "name": "rorbu_small",
+  "source": "rorbu_small.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 240,
+  "foot": [
+    120,
+    185
+  ],
+  "shadow": "rorbu_small_shadow.png",
+  "units_per_px": 0.00570984,
+  "footprint": [
+    0.9806,
+    0.8842
+  ],
+  "atlas": "rorbu_small_atlas.png",
+  "palette_colors": 27,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "rorbu_small_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          222,
+          232
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

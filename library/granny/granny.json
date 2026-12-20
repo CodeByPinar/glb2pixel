@@ -1,0 +1,58 @@
+{
+  "name": "granny",
+  "source": "granny.glb",
+  "view": "iso8",
+  "dirs": [
+    "S",
+    "SE",
+    "E",
+    "NE",
+    "N",
+    "NW",
+    "W",
+    "SW"
+  ],
+  "cell": 64,
+  "foot": [
+    32,
+    54
+  ],
+  "shadow": "granny_shadow.png",
+  "units_per_px": 0.017380059872103417,
+  "atlas": "granny_atlas.png",
+  "palette_colors": 24,
+  "outline": "tinted",
+  "clips": {
+    "idle": {
+      "row": 0,
+      "frames": 8,
+      "fps": 2.04,
+      "loop": true,
+      "sheet": "granny_idle.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          51,
+          59
+        ]
+      }
+    },
+    "walk": {
+      "row": 8,
+      "frames": 8,
+      "fps": 6.86,
+      "loop": true,
+      "sheet": "granny_walk.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          50,
+          59
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

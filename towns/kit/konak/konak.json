@@ -1,0 +1,43 @@
+{
+  "name": "konak",
+  "source": "konak.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 464,
+  "foot": [
+    232,
+    372
+  ],
+  "shadow": "konak_shadow.png",
+  "units_per_px": 0.00303949,
+  "footprint": [
+    1.0253,
+    0.9444
+  ],
+  "atlas": "konak_atlas.png",
+  "palette_colors": 28,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "konak_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          394,
+          423
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

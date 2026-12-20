@@ -1,0 +1,43 @@
+{
+  "name": "cesme",
+  "source": "cesme.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 160,
+  "foot": [
+    80,
+    119
+  ],
+  "shadow": "cesme_shadow.png",
+  "units_per_px": 0.00986477,
+  "footprint": [
+    1.1786,
+    0.904
+  ],
+  "atlas": "cesme_atlas.png",
+  "palette_colors": 25,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "cesme_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          120,
+          138
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

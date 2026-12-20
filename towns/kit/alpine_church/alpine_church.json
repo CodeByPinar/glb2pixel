@@ -1,0 +1,43 @@
+{
+  "name": "alpine_church",
+  "source": "alpine_church.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 440,
+  "foot": [
+    220,
+    366
+  ],
+  "shadow": "alpine_church_shadow.png",
+  "units_per_px": 0.00259966,
+  "footprint": [
+    0.4887,
+    0.6948
+  ],
+  "atlas": "alpine_church_atlas.png",
+  "palette_colors": 28,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "alpine_church_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          376,
+          428
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

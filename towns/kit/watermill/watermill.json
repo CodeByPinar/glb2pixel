@@ -1,0 +1,43 @@
+{
+  "name": "watermill",
+  "source": "watermill.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 368,
+  "foot": [
+    184,
+    283
+  ],
+  "shadow": "watermill_shadow.png",
+  "units_per_px": 0.00382965,
+  "footprint": [
+    1.0003,
+    0.9845
+  ],
+  "atlas": "watermill_atlas.png",
+  "palette_colors": 28,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "watermill_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          314,
+          339
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

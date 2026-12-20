@@ -1,0 +1,43 @@
+{
+  "name": "garland_poles",
+  "source": "garland_poles.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 216,
+  "foot": [
+    108,
+    171
+  ],
+  "shadow": "garland_poles_shadow.png",
+  "units_per_px": 0.00673692,
+  "footprint": [
+    1.5244,
+    0.1829
+  ],
+  "atlas": "garland_poles_atlas.png",
+  "palette_colors": 24,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "garland_poles_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          211,
+          211
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

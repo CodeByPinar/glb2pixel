@@ -1,0 +1,58 @@
+{
+  "name": "student_girl",
+  "source": "student_girl.glb",
+  "view": "iso8",
+  "dirs": [
+    "S",
+    "SE",
+    "E",
+    "NE",
+    "N",
+    "NW",
+    "W",
+    "SW"
+  ],
+  "cell": 64,
+  "foot": [
+    32,
+    54
+  ],
+  "shadow": "student_girl_shadow.png",
+  "units_per_px": 0.018191367465357263,
+  "atlas": "student_girl_atlas.png",
+  "palette_colors": 24,
+  "outline": "tinted",
+  "clips": {
+    "idle": {
+      "row": 0,
+      "frames": 8,
+      "fps": 2.04,
+      "loop": true,
+      "sheet": "student_girl_idle.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          51,
+          60
+        ]
+      }
+    },
+    "walk": {
+      "row": 8,
+      "frames": 8,
+      "fps": 6.86,
+      "loop": true,
+      "sheet": "student_girl_walk.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          49,
+          59
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

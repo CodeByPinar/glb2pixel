@@ -1,0 +1,43 @@
+{
+  "name": "alpine_barn",
+  "source": "alpine_barn.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 392,
+  "foot": [
+    196,
+    304
+  ],
+  "shadow": "alpine_barn_shadow.png",
+  "units_per_px": 0.00452161,
+  "footprint": [
+    1.3144,
+    1.1407
+  ],
+  "atlas": "alpine_barn_atlas.png",
+  "palette_colors": 28,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "alpine_barn_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          316,
+          329
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

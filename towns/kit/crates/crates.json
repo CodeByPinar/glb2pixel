@@ -1,0 +1,43 @@
+{
+  "name": "crates",
+  "source": "crates.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 88,
+  "foot": [
+    44,
+    67
+  ],
+  "shadow": "crates_shadow.png",
+  "units_per_px": 0.01904921,
+  "footprint": [
+    1.0566,
+    0.9552
+  ],
+  "atlas": "crates_atlas.png",
+  "palette_colors": 28,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "crates_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          64,
+          73
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

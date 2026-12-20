@@ -1,0 +1,43 @@
+{
+  "name": "serender",
+  "source": "serender.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 304,
+  "foot": [
+    152,
+    249
+  ],
+  "shadow": "serender_shadow.png",
+  "units_per_px": 0.00416926,
+  "footprint": [
+    0.8835,
+    0.882
+  ],
+  "atlas": "serender_atlas.png",
+  "palette_colors": 27,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "serender_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          264,
+          281
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

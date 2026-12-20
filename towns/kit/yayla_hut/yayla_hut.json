@@ -1,0 +1,43 @@
+{
+  "name": "yayla_hut",
+  "source": "yayla_hut.glb",
+  "view": "iso4",
+  "dirs": [
+    "SE",
+    "NE",
+    "NW",
+    "SW"
+  ],
+  "cell": 312,
+  "foot": [
+    156,
+    251
+  ],
+  "shadow": "yayla_hut_shadow.png",
+  "units_per_px": 0.00473171,
+  "footprint": [
+    1.033,
+    0.9872
+  ],
+  "atlas": "yayla_hut_atlas.png",
+  "palette_colors": 28,
+  "outline": "tinted",
+  "clips": {
+    "static": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "yayla_hut_static.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          261,
+          276
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

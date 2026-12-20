@@ -1,0 +1,58 @@
+{
+  "name": "lamb",
+  "source": "lamb.glb",
+  "view": "iso8",
+  "dirs": [
+    "S",
+    "SE",
+    "E",
+    "NE",
+    "N",
+    "NW",
+    "W",
+    "SW"
+  ],
+  "cell": 64,
+  "foot": [
+    32,
+    56
+  ],
+  "shadow": "lamb_shadow.png",
+  "units_per_px": 0.017687691204945347,
+  "atlas": "lamb_atlas.png",
+  "palette_colors": 24,
+  "outline": "tinted",
+  "clips": {
+    "idle": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "sheet": "lamb_idle.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          55,
+          58
+        ]
+      }
+    },
+    "walk": {
+      "row": 8,
+      "frames": 8,
+      "fps": 9.14,
+      "loop": true,
+      "sheet": "lamb_walk.png",
+      "qc": {
+        "clipped_frames": 0,
+        "empty_frames": 0,
+        "sprite_height_px": [
+          54,
+          60
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

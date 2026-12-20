@@ -1,0 +1,246 @@
+{
+  "generator": "Tripo AI text-to-model (HD v3.5), auto-rig and preset motions",
+  "pipeline": "glb2pixel --view iso8 --cell 64",
+  "characters": [
+    {
+      "id": "student_girl",
+      "title": "Student Girl",
+      "kind": "human",
+      "topology": "biped",
+      "clips": [
+        "idle",
+        "walk"
+      ],
+      "prompt": "Cute chibi schoolgirl game character, full body, standing upright in a T-pose with arms stretched out to the sides and legs apart, hands empty. Big round head about as tall as the body, large dark shiny eyes, rosy cheeks, small smile. Short brown hair with a ponytail and a yellow hair clip. Mint green hoodie, navy blue shorts, coral red sneakers, small backpack. Short thick arms and legs, chunky hands. Simple bold flat colors, smooth clean rounded shapes, stylized toy-like 3D figure, no fine detail.",
+      "negative_prompt": "realistic proportions, thin limbs, long legs, weapon, held object, pedestal, base, floor, multiple characters, animal ears, tail, transparent parts"
+    },
+    {
+      "id": "student_boy",
+      "title": "Student Boy",
+      "kind": "human",
+      "topology": "biped",
+      "clips": [
+        "idle",
+        "walk"
+      ],
+      "prompt": "Cute chibi schoolboy game character, full body, standing upright in a T-pose with arms stretched out to the sides and legs apart, hands empty. Big round head about as tall as the body, large dark shiny eyes, rosy cheeks, small smile. Short messy black hair. Sky blue hoodie, grey shorts, white sneakers with yellow soles, small yellow backpack. Short thick arms and legs, chunky hands. Simple bold flat colors, smooth clean rounded shapes, stylized toy-like 3D figure, no fine detail.",
+      "negative_prompt": "realistic proportions, thin limbs, long legs, weapon, held object, pedestal, base, floor, multiple characters, animal ears, tail, transparent parts"
+    },
+    {
+      "id": "knight",
+      "title": "Little Knight",
+      "kind": "human",
+      "topology": "biped",
+      "clips": [
+        "idle",
+        "walk"
+      ],
+      "prompt": "Cute chibi little knight game character, full body, standing upright in a T-pose with arms stretched out to the sides and legs apart, hands empty. Big round head about as tall as the body, large dark shiny eyes, rosy cheeks, small smile. Short blond hair, face fully visible, no helmet. Rounded silver plate armor with gold trim, short royal blue cape on the back, brown boots. Short thick arms and legs, chunky hands. Simple bold flat colors, smooth clean rounded shapes, stylized toy-like 3D figure, no fine detail.",
+      "negative_prompt": "realistic proportions, thin limbs, long legs, weapon, held object, pedestal, base, floor, multiple characters, animal ears, tail, transparent parts"
+    },
+    {
+      "id": "mage_girl",
+      "title": "Mage Girl",
+      "kind": "human",
+      "topology": "biped",
+      "clips": [
+        "idle",
+        "walk"
+      ],
+      "prompt": "Cute chibi little witch mage girl game character, full body, standing upright in a T-pose with arms stretched out to the sides and legs apart, hands empty. Big round head about as tall as the body, large dark shiny eyes, rosy cheeks, small smile. Long orange hair in two braids. Big floppy purple wizard hat with a yellow star, purple robe dress with a yellow belt, brown boots. Short thick arms and legs, chunky hands. Simple bold flat colors, smooth clean rounded shapes, stylized toy-like 3D figure, no fine detail.",
+      "negative_prompt": "realistic proportions, thin limbs, long legs, weapon, held object, pedestal, base, floor, multiple characters, animal ears, tail, transparent parts"
+    },
+    {
+      "id": "ranger",
+      "title": "Forest Ranger",
+      "kind": "human",
+      "topology": "biped",
+      "clips": [
+        "idle",
+        "walk"
+      ],
+      "prompt": "Cute chibi forest ranger archer boy game character, full body, standing upright in a T-pose with arms stretched out to the sides and legs apart, hands empty. Big round head about as tall as the body, large dark shiny eyes, rosy cheeks, small smile. Short brown hair. Green hooded cloak with the hood down, tan tunic, brown belt, brown boots, small leather quiver on the back. Short thick arms and legs, chunky hands. Simple bold flat colors, smooth clean rounded shapes, stylized toy-like 3D figure, no fine detail.",
+      "negative_prompt": "realistic proportions, thin limbs, long legs, weapon, held object, pedestal, base, floor, multiple characters, animal ears, tail, transparent parts"
+    },
+    {
+      "id": "farmer",
+      "title": "Farmer",
+      "kind": "human",
+      "topology": "biped",
+      "clips": [
+        "idle",
+        "walk"
+      ],
+      "prompt": "Cute chibi farmer girl game character, full body, standing upright in a T-pose with arms stretched out to the sides and legs apart, hands empty. Big round head about as tall as the body, large dark shiny eyes, rosy cheeks, small smile. Two short red pigtails. Wide yellow straw hat, blue denim overalls over a white shirt, red neckerchief, brown rubber boots. Short thick arms and legs, chunky hands. Simple bold flat colors, smooth clean rounded shapes, stylized toy-like 3D figure, no fine detail.",
+      "negative_prompt": "realistic proportions, thin limbs, long legs, weapon, held object, pedestal, base, floor, multiple characters, animal ears, tail, transparent parts"
+    },
+    {
+      "id": "chef",
+      "title": "Chef",
+      "kind": "human",
+      "topology": "biped",
+      "clips": [
+        "idle",
+        "walk"
+      ],
+      "prompt": "Cute chibi chef boy game character, full body, standing upright in a T-pose with arms stretched out to the sides and legs apart, hands empty. Big round head about as tall as the body, large dark shiny eyes, rosy cheeks, small smile. Short dark hair. Tall white chef hat, white double-breasted chef jacket, red neckerchief, black trousers, brown shoes. Short thick arms and legs, chunky hands. Simple bold flat colors, smooth clean rounded shapes, stylized toy-like 3D figure, no fine detail.",
+      "negative_prompt": "realistic proportions, thin limbs, long legs, weapon, held object, pedestal, base, floor, multiple characters, animal ears, tail, transparent parts"
+    },
+    {
+      "id": "pirate",
+      "title": "Pirate",
+      "kind": "human",
+      "topology": "biped",
+      "clips": [
+        "idle",
+        "walk"
+      ],
+      "prompt": "Cute chibi pirate girl game character, full body, standing upright in a T-pose with arms stretched out to the sides and legs apart, hands empty. Big round head about as tall as the body, large dark shiny eyes, rosy cheeks, small smile. Wavy black hair. Red bandana on the head, white and navy striped shirt, brown vest, tan trousers, black boots, gold earring. Short thick arms and legs, chunky hands. Simple bold flat colors, smooth clean rounded shapes, stylized toy-like 3D figure, no fine detail.",
+      "negative_prompt": "realistic proportions, thin limbs, long legs, weapon, held object, pedestal, base, floor, multiple characters, animal ears, tail, transparent parts"
+    },
+    {
+      "id": "ninja",
+      "title": "Ninja",
+      "kind": "human",
+      "topology": "biped",
+      "clips": [
+        "idle",
+        "walk"
+      ],
+      "prompt": "Cute chibi ninja boy game character, full body, standing upright in a T-pose with arms stretched out to the sides and legs apart, hands empty. Big round head about as tall as the body, large dark shiny eyes, rosy cheeks, small smile. Spiky dark hair, face fully visible. Dark blue ninja outfit, long red scarf around the neck, grey arm guards, dark blue sandals. Short thick arms and legs, chunky hands. Simple bold flat colors, smooth clean rounded shapes, stylized toy-like 3D figure, no fine detail.",
+      "negative_prompt": "realistic proportions, thin limbs, long legs, weapon, held object, pedestal, base, floor, multiple characters, animal ears, tail, transparent parts"
+    },
+    {
+      "id": "princess",
+      "title": "Princess",
+      "kind": "human",
+      "topology": "biped",
+      "clips": [
+        "idle",
+        "walk"
+      ],
+      "prompt": "Cute chibi little princess game character, full body, standing upright in a T-pose with arms stretched out to the sides and legs apart, hands empty. Big round head about as tall as the body, large dark shiny eyes, rosy cheeks, small smile. Long wavy golden hair. Small gold crown, puffy pink ball dress with white trim, pink shoes. Short thick arms and legs, chunky hands. Simple bold flat colors, smooth clean rounded shapes, stylized toy-like 3D figure, no fine detail.",
+      "negative_prompt": "realistic proportions, thin limbs, long legs, weapon, held object, pedestal, base, floor, multiple characters, animal ears, tail, transparent parts"
+    },
+    {
+      "id": "astronaut",
+      "title": "Astronaut",
+      "kind": "human",
+      "topology": "biped",
+      "clips": [
+        "idle",
+        "walk"
+      ],
+      "prompt": "Cute chibi astronaut boy game character, full body, standing upright in a T-pose with arms stretched out to the sides and legs apart, hands empty. Big round head about as tall as the body, large dark shiny eyes, rosy cheeks, small smile. Short brown hair, head uncovered, no helmet. Chunky white space suit with orange stripes, grey gloves, white boots, small grey life-support pack on the back. Short thick arms and legs, chunky hands. Simple bold flat colors, smooth clean rounded shapes, stylized toy-like 3D figure, no fine detail.",
+      "negative_prompt": "realistic proportions, thin limbs, long legs, weapon, held object, pedestal, base, floor, multiple characters, animal ears, tail, transparent parts"
+    },
+    {
+      "id": "doctor",
+      "title": "Doctor",
+      "kind": "human",
+      "topology": "biped",
+      "clips": [
+        "idle",
+        "walk"
+      ],
+      "prompt": "Cute chibi doctor girl game character, full body, standing upright in a T-pose with arms stretched out to the sides and legs apart, hands empty. Big round head about as tall as the body, large dark shiny eyes, rosy cheeks, small smile. Black hair in a bun. White lab coat over a teal shirt, stethoscope around the neck, navy trousers, white shoes. Short thick arms and legs, chunky hands. Simple bold flat colors, smooth clean rounded shapes, stylized toy-like 3D figure, no fine detail.",
+      "negative_prompt": "realistic proportions, thin limbs, long legs, weapon, held object, pedestal, base, floor, multiple characters, animal ears, tail, transparent parts"
+    },
+    {
+      "id": "explorer",
+      "title": "Explorer",
+      "kind": "human",
+      "topology": "biped",
+      "clips": [
+        "idle",
+        "walk"
+      ],
+      "prompt": "Cute chibi jungle explorer boy game character, full body, standing upright in a T-pose with arms stretched out to the sides and legs apart, hands empty. Big round head about as tall as the body, large dark shiny eyes, rosy cheeks, small smile. Short ginger hair. Khaki safari hat, khaki shirt and shorts, brown belt, red neckerchief, brown hiking boots, small green backpack. Short thick arms and legs, chunky hands. Simple bold flat colors, smooth clean rounded shapes, stylized toy-like 3D figure, no fine detail.",
+      "negative_prompt": "realistic proportions, thin limbs, long legs, weapon, held object, pedestal, base, floor, multiple characters, animal ears, tail, transparent parts"
+    },
+    {
+      "id": "viking",
+      "title": "Viking",
+      "kind": "human",
+      "topology": "biped",
+      "clips": [
+        "idle",
+        "walk"
+      ],
+      "prompt": "Cute chibi viking boy game character, full body, standing upright in a T-pose with arms stretched out to the sides and legs apart, hands empty. Big round head about as tall as the body, large dark shiny eyes, rosy cheeks, small smile. Long red braided hair. Round iron helmet with two short horns, brown fur vest over a green tunic, leather belt, fur boots. Short thick arms and legs, chunky hands. Simple bold flat colors, smooth clean rounded shapes, stylized toy-like 3D figure, no fine detail.",
+      "negative_prompt": "realistic proportions, thin limbs, long legs, weapon, held object, pedestal, base, floor, multiple characters, animal ears, tail, transparent parts"
+    },
+    {
+      "id": "granny",
+      "title": "Shopkeeper Granny",
+      "kind": "human",
+      "topology": "biped",
+      "clips": [
+        "idle",
+        "walk"
+      ],
+      "prompt": "Cute chibi kind old shopkeeper granny game character, full body, standing upright in a T-pose with arms stretched out to the sides and legs apart, hands empty. Big round head about as tall as the body, large dark shiny eyes, rosy cheeks, small smile. Grey hair in a round bun, small round glasses. Lavender cardigan, long plum skirt, white apron, brown slippers. Short thick arms and legs, chunky hands. Simple bold flat colors, smooth clean rounded shapes, stylized toy-like 3D figure, no fine detail.",
+      "negative_prompt": "realistic proportions, thin limbs, long legs, weapon, held object, pedestal, base, floor, multiple characters, animal ears, tail, transparent parts"
+    },
+    {
+      "id": "shiba_dog",
+      "title": "Shiba Dog",
+      "kind": "pet",
+      "topology": "quadruped",
+      "clips": [
+        "idle",
+        "walk"
+      ],
+      "prompt": "Cute chibi shiba inu puppy, full body, standing on all four legs in a neutral pose, legs straight and apart, looking forward. Big round head, large dark shiny eyes, rosy cheeks. Orange fur with a cream muzzle, chest and paws, pointed upright ears, curled fluffy tail. Short thick legs, plump rounded body. Simple bold flat colors, smooth clean rounded shapes, stylized toy-like 3D figure, no fine detail.",
+      "negative_prompt": "realistic, thin legs, sitting, lying down, collar leash, pedestal, base, floor, multiple animals, human, clothes, transparent parts"
+    },
+    {
+      "id": "calico_cat",
+      "title": "Calico Cat",
+      "kind": "pet",
+      "topology": "quadruped",
+      "clips": [
+        "idle",
+        "walk"
+      ],
+      "prompt": "Cute chibi calico kitten, full body, standing on all four legs in a neutral pose, legs straight and apart, looking forward. Big round head, large dark shiny eyes, rosy cheeks. White fur with large orange and black patches, pointed ears, long tail held up, pink nose. Short thick legs, plump rounded body. Simple bold flat colors, smooth clean rounded shapes, stylized toy-like 3D figure, no fine detail.",
+      "negative_prompt": "realistic, thin legs, sitting, lying down, collar leash, pedestal, base, floor, multiple animals, human, clothes, transparent parts"
+    },
+    {
+      "id": "bunny",
+      "title": "Bunny",
+      "kind": "pet",
+      "topology": "quadruped",
+      "clips": [
+        "idle",
+        "walk"
+      ],
+      "prompt": "Cute chibi bunny rabbit, full body, standing on all four legs in a neutral pose, legs straight and apart, looking forward. Big round head, large dark shiny eyes, rosy cheeks. Soft white fur, very long upright ears with pink insides, small round fluffy tail, pink nose. Short thick legs, plump rounded body. Simple bold flat colors, smooth clean rounded shapes, stylized toy-like 3D figure, no fine detail.",
+      "negative_prompt": "realistic, thin legs, sitting, lying down, collar leash, pedestal, base, floor, multiple animals, human, clothes, transparent parts"
+    },
+    {
+      "id": "piglet",
+      "title": "Piglet",
+      "kind": "pet",
+      "topology": "quadruped",
+      "clips": [
+        "idle",
+        "walk"
+      ],
+      "prompt": "Cute chibi piglet, full body, standing on all four legs in a neutral pose, legs straight and apart, looking forward. Big round head, large dark shiny eyes, rosy cheeks. Light pink skin, big round snout, floppy triangular ears, small curly tail. Short thick legs, plump rounded body. Simple bold flat colors, smooth clean rounded shapes, stylized toy-like 3D figure, no fine detail.",
+      "negative_prompt": "realistic, thin legs, sitting, lying down, collar leash, pedestal, base, floor, multiple animals, human, clothes, transparent parts"
+    },
+    {
+      "id": "lamb",
+      "title": "Lamb",
+      "kind": "pet",
+      "topology": "quadruped",
+      "clips": [
+        "idle",
+        "walk"
+      ],
+      "prompt": "Cute chibi baby lamb, full body, standing on all four legs in a neutral pose, legs straight and apart, looking forward. Big round head, large dark shiny eyes, rosy cheeks. Fluffy white wool body, light peach face and legs, small droopy ears, tiny tail. Short thick legs, plump rounded body. Simple bold flat colors, smooth clean rounded shapes, stylized toy-like 3D figure, no fine detail.",
+      "negative_prompt": "realistic, thin legs, sitting, lying down, collar leash, pedestal, base, floor, multiple animals, human, clothes, transparent parts"
+    }
+  ]
+}
